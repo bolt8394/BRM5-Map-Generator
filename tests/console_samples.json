@@ -1,0 +1,4 @@
+{
+  "_comment": "Record real console results here. Each sample: euler = the rx ry rz you typed into 'move'; x_axis/y_axis/z_axis = where the object's local X/Y/Z axes point in world space afterwards (unit vectors). While 'samples' is empty the console-comparison test is skipped.",
+  "samples": []
+}
